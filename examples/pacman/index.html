@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pac-Man (Browser)</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <h1>Pac-Man</h1>
+      <p class="instructions">
+        Use Arrow keys or WASD to move. Eat all pellets while avoiding ghosts.
+      </p>
+      <section class="hud" aria-live="polite">
+        <span>Score: <strong id="score">0</strong></span>
+        <span>Lives: <strong id="lives">3</strong></span>
+        <span>Level: <strong id="level">1</strong></span>
+      </section>
+      <canvas id="game" width="560" height="620" aria-label="Pac-Man game"></canvas>
+      <div id="status" class="status">Press Space to start / pause</div>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
